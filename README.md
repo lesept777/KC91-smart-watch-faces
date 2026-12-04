@@ -21,14 +21,17 @@ The KC91 is a budget-friendly, rugged outdoor smartwatch known for packing built
 ## Content of the bin foler
 The bin folder contains a list of bin file, that can be uploaded to the watch. They correspond to faces that can also be found using the dafit app:
 
-+ bin file - name of the face on dafit app
-+ 0ijMQKZ3R14eFh0NMjF4rJu6gdFuzm4h.bin	Ember pulse Hub
-+ 39500114094a4dd9f10931530097cd30.bin	Blue demon
-+ 4Vk3Ri9U7cAQqYt0vbjSjFFeJQHqUl1R.bin	Orbit radar
-+ BKjH2jBu8yvHocgvv937ogusVt3ZPc4S.bin	Future pulse
-+ JZBM1YMb9LJBVFnElvb2VyXUAKySfDdY.bin	Surge
-+ n1pNwS3ZFKWqVHqGqftrAPoklTzcRMVk.bin	Daily Vibe
-+ oWYfz0NlK1lNF7RdeH1ghQGP7y5c2Hw6.bin	Interstellar voyage
-+ wpPLcTeyX30jcLZ4FX6uZXYieEQn0FAs.bin	Prism moment
-+ yDdkI8hrjCOQoXTSDRhcwRZXYCa3miVD.bin	Seaside runner
-+ yJK69Zmz8q5WgDRC4YAc9kFQWnwLWJBA.bin	Rush zone
+| bin file | name of the face on dafit app |
+|----------|---------|
+| 0ijMQKZ3R14eFh0NMjF4rJu6gdFuzm4h.bin | Ember pulse Hub | 
+| 39500114094a4dd9f10931530097cd30.bin | lue demon | 
+| 4Vk3Ri9U7cAQqYt0vbjSjFFeJQHqUl1R.bin | Orbit radar | 
+| BKjH2jBu8yvHocgvv937ogusVt3ZPc4S.bin | Future pulse | 
+| JZBM1YMb9LJBVFnElvb2VyXUAKySfDdY.bin | Surge | 
+| n1pNwS3ZFKWqVHqGqftrAPoklTzcRMVk.bin | Daily Vibe | 
+| oWYfz0NlK1lNF7RdeH1ghQGP7y5c2Hw6.bin | Interstellar voyage | 
+| wpPLcTeyX30jcLZ4FX6uZXYieEQn0FAs.bin | Prism moment | 
+| yDdkI8hrjCOQoXTSDRhcwRZXYCa3miVD.bin | Seaside runner | 
+| yJK69Zmz8q5WgDRC4YAc9kFQWnwLWJBA.bin | Rush zone | 
+|----------|---------|
+
