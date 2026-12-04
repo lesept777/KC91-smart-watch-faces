@@ -18,7 +18,7 @@ The KC91 is a budget-friendly, rugged outdoor smartwatch known for packing built
 
 <img width="800" height="800" alt="6398341-10042751-47f21bb10578a3" src="https://github.com/user-attachments/assets/a0ed1033-3d5b-44f3-aab6-cb956cb5c06d" />
 
-## Content of the bin foler
+## Content of the bin folder
 The bin folder contains a list of bin file, that can be uploaded to the watch. They correspond to faces that can also be found using the dafit app:
 
 | bin file | name of the face on dafit app |
@@ -34,4 +34,5 @@ The bin folder contains a list of bin file, that can be uploaded to the watch. T
 | yDdkI8hrjCOQoXTSDRhcwRZXYCa3miVD.bin | Seaside runner | 
 | yJK69Zmz8q5WgDRC4YAc9kFQWnwLWJBA.bin | Rush zone | 
 
-
+## Content of the export folder
+The export folder contains the files for each face in the bin files.
