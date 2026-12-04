@@ -1,0 +1,105 @@
+fileType        C
+fileID          0x81
+dataCount       13
+blobCount       83
+faceNumber      12720
+
+#               TYPE  INDEX      X    Y    W    H
+faceData        0x01    080      0    0  240  240          # BACKGROUND     
+faceData        0x40    033     34  116   32   56          # TIME_H1        
+faceData        0x41    033     72  116   32   56          # TIME_H2        
+faceData        0x43    043    136  116   32   56          # TIME_M1        
+faceData        0x44    043    174  116   32   56          # TIME_M2        
+faceData        0x30    053     81   16   10   22          # DAY_NUM        
+faceData        0x60    073    113   16   45   22          # DAY_NAME       
+faceData        0x80    000     28   42   66   66          # HR_PROGBAR     
+faceData        0x90    011    146   42   66   66          # KCAL_PROGBAR   
+faceData        0x45    081    104   64   32   44          # TIME_AM        
+faceData        0x46    082    104   64   32   44          # TIME_PM        
+faceData        0x70    022     38  185  165   12          # STEPS_PROGBAR  
+faceData        0x73    063    121  207   10   22          # STEPS_B_CA     
+
+#             INDEX  CTYPE
+blobCompression 000  RLE_LINE 
+blobCompression 001  RLE_LINE 
+blobCompression 002  RLE_LINE 
+blobCompression 003  RLE_LINE 
+blobCompression 004  RLE_LINE 
+blobCompression 005  RLE_LINE 
+blobCompression 006  RLE_LINE 
+blobCompression 007  RLE_LINE 
+blobCompression 008  RLE_LINE 
+blobCompression 009  RLE_LINE 
+blobCompression 010  RLE_LINE 
+blobCompression 011  RLE_LINE 
+blobCompression 012  RLE_LINE 
+blobCompression 013  RLE_LINE 
+blobCompression 014  RLE_LINE 
+blobCompression 015  RLE_LINE 
+blobCompression 016  RLE_LINE 
+blobCompression 017  RLE_LINE 
+blobCompression 018  RLE_LINE 
+blobCompression 019  RLE_LINE 
+blobCompression 020  RLE_LINE 
+blobCompression 021  RLE_LINE 
+blobCompression 022  RLE_LINE 
+blobCompression 023  RLE_LINE 
+blobCompression 024  RLE_LINE 
+blobCompression 025  RLE_LINE 
+blobCompression 026  RLE_LINE 
+blobCompression 027  RLE_LINE 
+blobCompression 028  RLE_LINE 
+blobCompression 029  RLE_LINE 
+blobCompression 030  RLE_LINE 
+blobCompression 031  RLE_LINE 
+blobCompression 032  RLE_LINE 
+blobCompression 033  RLE_LINE 
+blobCompression 034  RLE_LINE 
+blobCompression 035  RLE_LINE 
+blobCompression 036  RLE_LINE 
+blobCompression 037  RLE_LINE 
+blobCompression 038  RLE_LINE 
+blobCompression 039  RLE_LINE 
+blobCompression 040  RLE_LINE 
+blobCompression 041  RLE_LINE 
+blobCompression 042  RLE_LINE 
+blobCompression 043  RLE_LINE 
+blobCompression 044  RLE_LINE 
+blobCompression 045  RLE_LINE 
+blobCompression 046  RLE_LINE 
+blobCompression 047  RLE_LINE 
+blobCompression 048  RLE_LINE 
+blobCompression 049  RLE_LINE 
+blobCompression 050  RLE_LINE 
+blobCompression 051  RLE_LINE 
+blobCompression 052  RLE_LINE 
+blobCompression 053  NONE     
+blobCompression 054  NONE     
+blobCompression 055  NONE     
+blobCompression 056  NONE     
+blobCompression 057  NONE     
+blobCompression 058  NONE     
+blobCompression 059  NONE     
+blobCompression 060  NONE     
+blobCompression 061  NONE     
+blobCompression 062  NONE     
+blobCompression 063  NONE     
+blobCompression 064  NONE     
+blobCompression 065  NONE     
+blobCompression 066  NONE     
+blobCompression 067  NONE     
+blobCompression 068  NONE     
+blobCompression 069  NONE     
+blobCompression 070  NONE     
+blobCompression 071  NONE     
+blobCompression 072  NONE     
+blobCompression 073  RLE_LINE 
+blobCompression 074  RLE_LINE 
+blobCompression 075  RLE_LINE 
+blobCompression 076  RLE_LINE 
+blobCompression 077  RLE_LINE 
+blobCompression 078  RLE_LINE 
+blobCompression 079  RLE_LINE 
+blobCompression 080  RLE_LINE 
+blobCompression 081  RLE_LINE 
+blobCompression 082  RLE_LINE 

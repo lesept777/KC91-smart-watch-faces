@@ -1,0 +1,402 @@
+{
+  "version": 1,
+  "format": "typeC",
+  "fileID": 129,
+  "faceNumber": 12720,
+  "animationFrames": 0,
+  "fileName": "39500114094a4dd9f10931530097cd30.bin",
+  "layers": [
+    {
+      "id": "layer_mwy36frb_2",
+      "type": 1,
+      "x": 0,
+      "y": 0,
+      "assetSetId": "asset_mwy36frb_1"
+    },
+    {
+      "id": "layer_mwy36frb_4",
+      "type": 64,
+      "x": 34,
+      "y": 116,
+      "assetSetId": "asset_mwy36frb_3"
+    },
+    {
+      "id": "layer_mwy36frb_5",
+      "type": 65,
+      "x": 72,
+      "y": 116,
+      "assetSetId": "asset_mwy36frb_3"
+    },
+    {
+      "id": "layer_mwy36frb_7",
+      "type": 67,
+      "x": 136,
+      "y": 116,
+      "assetSetId": "asset_mwy36frb_6"
+    },
+    {
+      "id": "layer_mwy36frb_8",
+      "type": 68,
+      "x": 174,
+      "y": 116,
+      "assetSetId": "asset_mwy36frb_6"
+    },
+    {
+      "id": "layer_mwy36frb_10",
+      "type": 48,
+      "x": 81,
+      "y": 16,
+      "assetSetId": "asset_mwy36frb_9"
+    },
+    {
+      "id": "layer_mwy36frb_12",
+      "type": 96,
+      "x": 113,
+      "y": 16,
+      "assetSetId": "asset_mwy36frb_11"
+    },
+    {
+      "id": "layer_mwy36frb_14",
+      "type": 128,
+      "x": 28,
+      "y": 42,
+      "assetSetId": "asset_mwy36frb_13"
+    },
+    {
+      "id": "layer_mwy36frb_16",
+      "type": 144,
+      "x": 146,
+      "y": 42,
+      "assetSetId": "asset_mwy36frb_15"
+    },
+    {
+      "id": "layer_mwy36frb_18",
+      "type": 69,
+      "x": 104,
+      "y": 64,
+      "assetSetId": "asset_mwy36frb_17"
+    },
+    {
+      "id": "layer_mwy36frb_20",
+      "type": 70,
+      "x": 104,
+      "y": 64,
+      "assetSetId": "asset_mwy36frb_19"
+    },
+    {
+      "id": "layer_mwy36frb_22",
+      "type": 112,
+      "x": 38,
+      "y": 185,
+      "assetSetId": "asset_mwy36frb_21"
+    },
+    {
+      "id": "layer_mwy36frb_24",
+      "type": 115,
+      "x": 121,
+      "y": 207,
+      "assetSetId": "asset_mwy36frb_23"
+    }
+  ],
+  "assetSets": [
+    {
+      "id": "asset_mwy36frb_1",
+      "name": "BACKGROUND",
+      "width": 240,
+      "height": 240,
+      "count": 1,
+      "kind": "image",
+      "slotFiles": [
+        "080.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_3",
+      "name": "TIME_H1",
+      "width": 32,
+      "height": 56,
+      "count": 10,
+      "kind": "digits",
+      "slotFiles": [
+        "033.bmp",
+        "034.bmp",
+        "035.bmp",
+        "036.bmp",
+        "037.bmp",
+        "038.bmp",
+        "039.bmp",
+        "040.bmp",
+        "041.bmp",
+        "042.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_6",
+      "name": "TIME_M1",
+      "width": 32,
+      "height": 56,
+      "count": 10,
+      "kind": "digits",
+      "slotFiles": [
+        "043.bmp",
+        "044.bmp",
+        "045.bmp",
+        "046.bmp",
+        "047.bmp",
+        "048.bmp",
+        "049.bmp",
+        "050.bmp",
+        "051.bmp",
+        "052.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_9",
+      "name": "DAY_NUM",
+      "width": 10,
+      "height": 22,
+      "count": 10,
+      "kind": "digits",
+      "slotFiles": [
+        "053.bmp",
+        "054.bmp",
+        "055.bmp",
+        "056.bmp",
+        "057.bmp",
+        "058.bmp",
+        "059.bmp",
+        "060.bmp",
+        "061.bmp",
+        "062.bmp"
+      ],
+      "slotCompressions": [
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_11",
+      "name": "DAY_NAME",
+      "width": 45,
+      "height": 22,
+      "count": 7,
+      "kind": "day-names",
+      "slotFiles": [
+        "073.bmp",
+        "074.bmp",
+        "075.bmp",
+        "076.bmp",
+        "077.bmp",
+        "078.bmp",
+        "079.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_13",
+      "name": "HR_PROGBAR",
+      "width": 66,
+      "height": 66,
+      "count": 11,
+      "kind": "progbar",
+      "slotFiles": [
+        "000.bmp",
+        "001.bmp",
+        "002.bmp",
+        "003.bmp",
+        "004.bmp",
+        "005.bmp",
+        "006.bmp",
+        "007.bmp",
+        "008.bmp",
+        "009.bmp",
+        "010.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_15",
+      "name": "KCAL_PROGBAR",
+      "width": 66,
+      "height": 66,
+      "count": 11,
+      "kind": "progbar",
+      "slotFiles": [
+        "011.bmp",
+        "012.bmp",
+        "013.bmp",
+        "014.bmp",
+        "015.bmp",
+        "016.bmp",
+        "017.bmp",
+        "018.bmp",
+        "019.bmp",
+        "020.bmp",
+        "021.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_17",
+      "name": "TIME_AM",
+      "width": 32,
+      "height": 44,
+      "count": 1,
+      "kind": "label",
+      "slotFiles": [
+        "081.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_19",
+      "name": "TIME_PM",
+      "width": 32,
+      "height": 44,
+      "count": 1,
+      "kind": "label",
+      "slotFiles": [
+        "082.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_21",
+      "name": "STEPS_PROGBAR",
+      "width": 165,
+      "height": 12,
+      "count": 11,
+      "kind": "progbar",
+      "slotFiles": [
+        "022.bmp",
+        "023.bmp",
+        "024.bmp",
+        "025.bmp",
+        "026.bmp",
+        "027.bmp",
+        "028.bmp",
+        "029.bmp",
+        "030.bmp",
+        "031.bmp",
+        "032.bmp"
+      ],
+      "slotCompressions": [
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE",
+        "RLE_LINE"
+      ]
+    },
+    {
+      "id": "asset_mwy36frb_23",
+      "name": "STEPS_B_CA",
+      "width": 10,
+      "height": 22,
+      "count": 10,
+      "kind": "digits",
+      "slotFiles": [
+        "063.bmp",
+        "064.bmp",
+        "065.bmp",
+        "066.bmp",
+        "067.bmp",
+        "068.bmp",
+        "069.bmp",
+        "070.bmp",
+        "071.bmp",
+        "072.bmp"
+      ],
+      "slotCompressions": [
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE",
+        "NONE"
+      ]
+    }
+  ],
+  "guides": []
+}
