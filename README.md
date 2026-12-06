@@ -34,7 +34,7 @@ The bin folder contains a list of bin file, that can be uploaded to the watch. T
 | yDdkI8hrjCOQoXTSDRhcwRZXYCa3miVD.bin | Seaside runner | 
 | yJK69Zmz8q5WgDRC4YAc9kFQWnwLWJBA.bin | Rush zone | 
 
-These files can also be downloaded at https://qn-hscdn2.moyoung.com/files/<filenema.bin>
+These files can also be downloaded at https://qn-hscdn2.moyoung.com/files/<filename.bin>
 
 ## Content of the export folder
 The export folder contains the files for each face in the bin files.
