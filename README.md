@@ -33,6 +33,7 @@ The bin folder contains a list of bin file, that can be uploaded to the watch. T
 | wpPLcTeyX30jcLZ4FX6uZXYieEQn0FAs.bin | Prism moment | 
 | yDdkI8hrjCOQoXTSDRhcwRZXYCa3miVD.bin | Seaside runner | 
 | yJK69Zmz8q5WgDRC4YAc9kFQWnwLWJBA.bin | Rush zone | 
+| oDtEE1LJ4Bpstf2c5lVmTAdCGIE01apI.bin | Deep blue chrono |
 
 These files can also be downloaded at https://qn-hscdn2.moyoung.com/files/<filename.bin>
 
