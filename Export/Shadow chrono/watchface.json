@@ -1,0 +1,151 @@
+{
+  "type_str": "extrathunder watchface",
+  "rev": 0,
+  "tpls": 0,
+  "api_ver": 35,
+  "unknown": 65535,
+  "preview_img_data": {
+    "w": 200,
+    "h": 200,
+    "file_name": "preview.bmp"
+  },
+  "digits": [
+    {
+      "img_data": [
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_0.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_1.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_2.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_3.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_4.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_5.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_6.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_7.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_8.bmp"
+        },
+        {
+          "w": 15,
+          "h": 12,
+          "file_name": "digit_0_9.bmp"
+        }
+      ],
+      "unknown": 257
+    },
+    {
+      "img_data": [
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_0.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_1.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_2.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_3.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_4.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_5.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_6.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_7.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_8.bmp"
+        },
+        {
+          "w": 14,
+          "h": 11,
+          "file_name": "digit_1_9.bmp"
+        }
+      ],
+      "unknown": 0
+    }
+  ],
+  "elements": [
+    {
+      "e_type": "dash",
+      "img_data": {
+        "w": 1,
+        "h": 1,
+        "file_name": "dash.bmp"
+      }
+    },
+    {
+      "e_type": "image",
+      "x": 0,
+      "y": 0,
+      "img_data": {
+        "w": 360,
+        "h": 360,
+        "file_name": "image_0.bmp"
+      }
+    },
+    {
+      "e_type": "k_cal_num",
+      "digit_set": 0,
+      "align": 2,
+      "x": 180,
+      "y": 100
+    }
+  ]
+}
